@@ -1,0 +1,149 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>MEDIANAV</title>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+
+  <!-- Bootstrap 4 -->
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@4.6.2/dist/css/bootstrap.min.css">
+  <script src="https://cdn.jsdelivr.net/npm/jquery@3.7.1/dist/jquery.slim.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/popper.js@1.16.1/dist/umd/popper.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@4.6.2/dist/js/bootstrap.bundle.min.js"></script>
+
+  <style>
+    header{
+      border:2px double black;
+      text-align:center;
+      padding:15px;
+      font-size:25px;
+      font-weight:bold;
+      background-image: linear-gradient(to right,
+      rgb(229,251,152),
+      rgb(77,82,246),
+      mediumslateblue,
+      rgb(170,69,232),
+      rgb(165,75,234));
+    }
+
+    nav{
+      border:2px solid blueviolet;
+    }
+
+    .carousel-inner img{
+      width:100%;
+      height:300px;
+      object-fit:cover;
+      border:5px solid mediumvioletred;
+    }
+    body{
+        background-color:violet;
+    }
+  </style>
+</head>
+
+<body>
+
+<header>MEDIAQUERY WITH SLIDING</header>
+
+<nav class="navbar navbar-expand-md bg-info navbar-dark justify-content-center sticky-top">
+  <ul class="navbar-nav">
+    <li class="nav-item"><a class="nav-link" href="#">HOME</a></li>
+    <li class="nav-item"><a class="nav-link" href="#">ABOUT</a></li>
+    <li class="nav-item"><a class="nav-link" href="#">CONTACT US</a></li>
+    <li class="nav-item"><a class="nav-link" href="#">Projects</a></li>
+
+    <li class="nav-item dropdown">
+      <a class="nav-link dropdown-toggle" data-toggle="dropdown" href="#">
+        The Web development Projects
+      </a>
+      <div class="dropdown-menu dropdown-menu-right">
+        <a class="dropdown-item" href="#">HTML</a>
+        <a class="dropdown-item" href="#">CSS</a>
+        <a class="dropdown-item" href="#">JavaScript</a>
+        <a class="dropdown-item" href="#">React</a>
+      </div>
+    </li>
+  </ul>
+</nav>
+
+<!-- Carousels Section -->
+<div class="container mt-4">
+  <div class="row">
+
+    <!-- Carousel 1 -->
+    <div class="col-md-6 mb-4">
+      <div id="demo1" class="carousel slide" data-ride="carousel">
+        <div class="carousel-inner">
+          <div class="carousel-item active"><img src="pro.jpeg"></div>
+          <div class="carousel-item"><img src="prooo.jpeg"></div>
+          <div class="carousel-item"><img src="html1.avif"></div>
+          <div class="carousel-item"><img src="html2.png"></div>
+        </div>
+        <a class="carousel-control-prev" href="#demo1" data-slide="prev">
+          <span class="carousel-control-prev-icon"></span>
+        </a>
+        <a class="carousel-control-next" href="#demo1" data-slide="next">
+          <span class="carousel-control-next-icon"></span>
+        </a>
+      </div>
+    </div>
+
+    <!-- Carousel 2 -->
+    <div class="col-md-6 mb-4">
+      <div id="demo2" class="carousel slide" data-ride="carousel">
+        <div class="carousel-inner">
+          <div class="carousel-item active"><img src="pro1.webp"></div>
+          <div class="carousel-item"><img src="css1.webp"></div>
+          <div class="carousel-item"><img src="css2.jpeg"></div>
+        </div>
+        <a class="carousel-control-prev" href="#demo2" data-slide="prev">
+          <span class="carousel-control-prev-icon"></span>
+        </a>
+        <a class="carousel-control-next" href="#demo2" data-slide="next">
+          <span class="carousel-control-next-icon"></span>
+        </a>
+      </div>
+    </div>
+
+    <!-- Carousel 3 -->
+    <div class="col-md-6 mb-4">
+      <div id="demo3" class="carousel slide" data-ride="carousel">
+        <div class="carousel-inner">
+          <div class="carousel-item active"><img src="pro2.jpeg"></div>
+          <div class="carousel-item"><img src="js2.avif"></div>
+          <div class="carousel-item"><img src="js3.jpeg"></div>
+          <div class="carousel-item"><img src="js1.jpeg"></div>
+        </div>
+        <a class="carousel-control-prev" href="#demo3" data-slide="prev">
+          <span class="carousel-control-prev-icon"></span>
+        </a>
+        <a class="carousel-control-next" href="#demo3" data-slide="next">
+          <span class="carousel-control-next-icon"></span>
+        </a>
+      </div>
+    </div>
+
+    <!-- Carousel 4 -->
+    <div class="col-md-6 mb-4">
+      <div id="demo4" class="carousel slide" data-ride="carousel">
+        <div class="carousel-inner">
+          <div class="carousel-item active"><img src="pro3.jpeg"></div>
+          <div class="carousel-item"><img src="re3.jpeg"></div>
+          <div class="carousel-item"><img src="re2.jpeg"></div>
+          <div class="carousel-item"><img src="re1.webp"></div>
+        </div>
+        <a class="carousel-control-prev" href="#demo4" data-slide="prev">
+          <span class="carousel-control-prev-icon"></span>
+        </a>
+        <a class="carousel-control-next" href="#demo4" data-slide="next">
+          <span class="carousel-control-next-icon"></span>
+        </a>
+      </div>
+    </div>
+
+  </div>
+</div>
+
+</body>
+</html>
